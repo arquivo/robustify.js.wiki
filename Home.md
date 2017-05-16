@@ -1,4 +1,4 @@
-# Robusitfy.js
+# Robustify.js
 
 robustify.js is a javascript add-on for web pages to fight link rot or content drift. It is an implementation of Herbert Van de Sompel's [Memento Robust Links - Link Decoration specification](http://robustlinks.mementoweb.org/spec/) (based in the [Hiberlink](http://hiberlink.org/) project). With robustify.js active on a page, any clicked hyperlink will test if the linked page is available online. If the page is not online, robustify.js will redirect the user to a version in a web archive, by default using the Memento Time Travel service.
 
