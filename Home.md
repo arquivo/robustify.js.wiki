@@ -22,9 +22,9 @@ To robustify an web page the following code snippet has to be inserted at the bo
     </body>
 
 
-## How _Robustify_ works
+## How _robustify.arquivo.pt_ works
 
-![Robustify diagram](https://github.com/arquivo/pwa-technologies/blob/master/robustifyDiagram.png)
+![Robustify diagram](https://github.com/arquivo/robustify.js/blob/master/robustifyDiagram.png)
 
 **1. Embedded script**
 
@@ -69,7 +69,7 @@ If the service receives as a GET parameter, the value soft404detect indicates th
 After receiving the response from the service, it is analyzed whether the status code of the response is a 200. If so, a new url is constructed to which the page will be redirected based on the configured settings, which in our case are:
 
 `"archive"        : "http://arquivo.pt/wayback/{yyyymmddhhmmss}/{url}"`
-
+https://github.com/arquivo/robustify.js/blob/master/robustifyDiagram.png
 Onde o yyyymmddhhmmss será substituído pela data actual* e o url pelo o url testado. Antes de ser redirecionado é mostrado um pop-up com o texto que está configurado nos settings:
 
 Where yyyymmddhhmmss will be replaced by the current* date and url by the url tested. Before being redirected a popup with the text that is configured in the settings is shown:
