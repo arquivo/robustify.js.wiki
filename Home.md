@@ -77,7 +77,6 @@ If the service receives as a GET parameter, the value soft404detect indicates th
 After receiving the response from the service, it is analyzed whether the status code of the response is a 200. If so, a new url is constructed to which the page will be redirected based on the configured settings, which in our case are:
 
 `"archive"        : "http://arquivo.pt/wayback/{yyyymmddhhmmss}/{url}"`
-https://github.com/arquivo/robustify.js/blob/master/robustifyDiagram.png
 
 Where yyyymmddhhmmss will be replaced by the current* date and url by the url tested. Before being redirected a popup with the text that is configured in the settings is shown:
 
