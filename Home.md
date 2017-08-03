@@ -13,7 +13,7 @@ Websites using the robustify.js with [Arquivo.pt](http://arquivo.pt) infrastrutu
 - http://cascaisgarage.pt
 
 
-## How to use
+## How to use ?
 
 To robustify an web page the following code snippet has to be inserted at the bottom of the body element of the web page:
 
@@ -29,7 +29,8 @@ To robustify an web page the following code snippet has to be inserted at the bo
     </body>
 
 
-## How _robustify.arquivo.pt_ works
+## How _robustify.arquivo.pt_ works ?
+
 
 ![Robustify diagram](https://github.com/arquivo/robustify.js/blob/master/robustifyDiagram.png)
 
