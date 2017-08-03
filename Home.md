@@ -37,7 +37,7 @@ To robustify an web page the following code snippet has to be inserted at the bo
 
 **1. Embedded script**
 
-   * The flow starts by integrating the following script into the _html_ page.
+   * The workflow starts by integrating the following script into the HTML page.
 
 
     <body>
@@ -53,21 +53,21 @@ To robustify an web page the following code snippet has to be inserted at the bo
 
 **2. Trigger the onclick event**
 
-When the html page is loaded by the browser an onclick event is added to all the anchors (href attribute). At each click on a link is called the robustLink function of the service Robustify.js.
+When the HTML page is loaded by the browser an onclick event is added to all the anchors (href attribute). At each click on a link is called the robustLink function of the service robustifyArquivoPT.js.
 
 **3. Process anchor** 
 
-Process the link, tests if given link is available by calling a JSON service resulting object is presented to callback. 
+Process the link, tests if given link is available by calling a JSON service, robustify.arquivo.pt/statuscodeArquivoPT.php, resulting object is presented to callback. 
 
 **4.Call the service** 
 
-Calls the JSON service with the following parameters:
+Calls the service **statuscodeArquivoPT.php** with the following parameters:
 
-  * link: the url to be tested
-  * uA: the user agent of the client page
-  * origin: current page location
+  * **link**: the url to be tested
+  * **uA**: the user agent of the client page
+  * **origin**: current page location
 
-**5. Process url and 6. Request to link** 
+**5. Process URL** and **6. Request to link** 
 
 The JSON service, implemented in PHP, starts by making a GET request to the link being tested. To do this, it builds the request headers based on the information provided, such as the user agent and reference. After sending the request and obtaining the response, extract the status code from the header of the response. Analyzes the status code, if status code is 403 or 405 repeats the request, changing the order type to HEAD. Otherwise, it analyzes the location field of the response header, if it’s not empty (redirect), it follows the next link up to a depth of 5 levels. Finally, it returns the status codes of all attempts to access the various links.
 
@@ -79,7 +79,6 @@ After receiving the response from the service, it is analyzed whether the status
 
 `"archive"        : "http://arquivo.pt/wayback/{yyyymmddhhmmss}/{url}"`
 https://github.com/arquivo/robustify.js/blob/master/robustifyDiagram.png
-Onde o yyyymmddhhmmss será substituído pela data actual* e o url pelo o url testado. Antes de ser redirecionado é mostrado um pop-up com o texto que está configurado nos settings:
 
 Where yyyymmddhhmmss will be replaced by the current* date and url by the url tested. Before being redirected a popup with the text that is configured in the settings is shown:
 
@@ -89,4 +88,11 @@ If the answer is a 200, be redirected to the url tested.
 
 *If the anchor tag contains the data-versiondate attribute, this value will be assumed. Otherwise, the current date is considered.
 
+### Example of request to statuscodeArquivoPT.php
+
+[http://robustify.arquivo.pt/statuscodeArquivoPT.php?url=http://www.publico.pt&origin=http://www.google.pt&uA:Mozilla/5.0%20(Windows%20NT%206.1;%20Win64;%20x64;%20rv:47.0)%20Gecko/20100101%20Firefox/47.0](http://robustify.arquivo.pt/statuscodeArquivoPT.php?url=http://www.publico.pt&origin=http://www.google.pt&uA:Mozilla/5.0%20(Windows%20NT%206.1;%20Win64;%20x64;%20rv:47.0)%20Gecko/20100101%20Firefox/47.0)
+
+### Response elements
+
+`{"request":"http:\/\/www.publico.pt","headers":[{"statuscode":200}]}`
 
