@@ -4,7 +4,7 @@ robustify.js is a javascript that attempts to fight [link rot](https://en.wikipe
 
 robustify.js will make any clicked hyperlink test if the linked page is available online. If it is not, it will redirect the user to a web archive, by default using the [Memento Time Travel service](http://timetravel.mementoweb.org/).
 
-This repository is a fork from [René Voorburg robustify.js](https://github.com/renevoorburg/robustify.js), where is provided a customized version named [robustifyArquivoPT.js](https://github.com/arquivo/robustify.js/blob/master/js/robustifyArquivoPT.js) that use the [Arquivo.pt Robustify Service](http://robustify.arquivo.pt) to verify the status code of a URL and retrieving an archived version of the URL from the Arquivo.pt infrastructure.
+This repository is a fork from [René Voorburg robustify.js](https://github.com/renevoorburg/robustify.js). It provides a customized version named [robustifyArquivoPT.js](https://github.com/arquivo/robustify.js/blob/master/js/robustifyArquivoPT.js) that use the [Arquivo.pt Robustify Service](http://robustify.arquivo.pt) to verify the status code of a URL and retrieving an archived version of the URL from the Arquivo.pt infrastructure.
 
 Websites using the robustify.js with [Arquivo.pt](http://arquivo.pt) infrastrutucture:
 - http://sobre.arquivo.pt
