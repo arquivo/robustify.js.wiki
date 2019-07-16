@@ -1,6 +1,6 @@
 # robustify.arquivo.pt
 
-**This project was abandoned because the robustify client-side script caused problems with the replay of web-archived pages that included it. **
+*This project was abandoned because the robustify client-side script caused problems with the replay of web-archived pages that included it. *
 
 Robustify.arquivo.pt is a mechanism that automatically fixes broken links in web pages. 
 
