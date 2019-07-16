@@ -1,7 +1,7 @@
 # robustify.arquivo.pt
 
 **This project was abandoned because the robustify client-side script caused problems with the replay of web-archived pages that included it, preventing navigation across web-archived resources.
-For instance, links on web-archived pages referenced calls to the live-web service statuscodeArquivoPT.php https://arquivo.pt/wayback/20180628131252/http://robustify.arquivo.pt/statuscodeArquivoPT.php?url=http%3A%2F%2Fvisibilidadenet.wordpress.com instead of https://arquivo.pt/wayback/20180628131252/http%3A%2F%2Fvisibilidadenet.wordpress.com**
+For instance, links on web-archived pages referenced calls to the live-web service statuscodeArquivoPT.php https://arquivo.pt/wayback/20180628131252/http://robustify.arquivo.pt/statuscodeArquivoPT.php?url=http%3A%2F%2Fvisibilidadenet.wordpress.com instead of https://arquivo.pt/wayback/20180628131252/http://visibilidadenet.wordpress.com**
 
 
 When a broken link is detected, it provides users the option to access a previous version of the linked web page that was preserved by a web archive. Webmasters just need to add one single line of code to benefit from this feature on their sites and stop worrying about fixing the numerous broken links that rise across their old pages.
