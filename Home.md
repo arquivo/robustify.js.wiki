@@ -1,5 +1,7 @@
 # robustify.arquivo.pt
 
+This project was abandoned because the robustify client-side script caused problems with the replay of web-archived pages that included it. 
+
 Robustify.arquivo.pt is a mechanism that automatically fixes broken links in web pages. 
 
 When a broken link is detected, it provides users the option to access a previous version of the linked web page that was preserved by a web archive. Webmasters just need to add one single line of code to benefit from this feature on their sites and stop worrying about fixing the numerous broken links that rise across their old pages.
