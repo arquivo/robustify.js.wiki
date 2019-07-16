@@ -1,6 +1,7 @@
 # robustify.arquivo.pt
 
-**This project was abandoned because the robustify client-side script caused problems with the replay of web-archived pages that included it, preventing navigation across web-archived resources.
+**This project was abandoned because the robustify client-side script caused problems with the replay of [web-archived pages that included it](https://arquivo.pt/wayback/20180628131252/http://visibilidade.net/tutorial/index.html)
+, preventing navigation across web-archived resources.
 For instance, links on web-archived pages referenced calls to the live-web service statuscodeArquivoPT.php https://arquivo.pt/wayback/20180628131252/http://robustify.arquivo.pt/statuscodeArquivoPT.php?url=http%3A%2F%2Fvisibilidadenet.wordpress.com instead of https://arquivo.pt/wayback/20180628131252/http://visibilidadenet.wordpress.com**
 
 
