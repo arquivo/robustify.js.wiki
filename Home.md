@@ -1,14 +1,6 @@
 # robustify.arquivo.pt
 
-**This project was abandoned because the robustify client-side script caused problems with the replay of web-archived pages that included it.**
-
-Details: For instance, [this page included the robustify script when it was on the live-web](https://arquivo.pt/wayback/20180628131252/http://visibilidade.net/tutorial/index.html). The navigation among links to content that is web-archived it works fine, for example among internal links ([Cor do texto: baixo contraste é suicídio](https://arquivo.pt/wayback/20180628131252/http://visibilidade.net/tutorial/Cor-do-texto-baixo-contraste.html)). The robustify.arquivo.pt/statuscodeArquivoPT.php returns 200 and the wayback link (/wayback/20180628131252/http://visibilidade.net/tutorial/Cor-do-texto-baixo-contraste.html) is kept enabling the users to continue their navigation across web-archived pages.
-
-However, if the links reference a web-archived version of a resource that was not web-archived, the robustify.arquivo.pt/statuscodeArquivoPT.php returns 404 and the robustify script is applied that redirects links to the web-archived links using the wayback URL as parameter https://www.arquivo.pt/wayback/20180628131252/http://robustify.arquivo.pt/statuscodeArquivoPT.php?url=http%3A%2F%2Fvisibilidadenet.wordpress.com%2F2012%2F12%2F28%2Fa-escrita-para-a-web-obedece-a-regras-diferentes.
-
-Observe this behavior by navigating through the page link [A escrita para a web obedece a regras diferentes:](https://arquivo.pt/wayback/20180628131252/http://visibilidadenet.wordpress.com/2012/12/28/a-escrita-para-a-web-obedece-a-regras-diferentes/) but ensure first that the site [http://visibilidadenet.wordpress.com](http://visibilidadenet.wordpress.com) is still online.
-
-Robustify.arquivo.pt is a mechanism that automatically fixes broken links in web pages. 
+**This project was abandoned because the robustify client-side script caused problems with the replay of web-archived pages that included it, preventing navigation across web-archived resources**
 
 When a broken link is detected, it provides users the option to access a previous version of the linked web page that was preserved by a web archive. Webmasters just need to add one single line of code to benefit from this feature on their sites and stop worrying about fixing the numerous broken links that rise across their old pages.
 
