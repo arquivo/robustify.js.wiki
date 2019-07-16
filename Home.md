@@ -2,6 +2,8 @@
 
 **This project was abandoned because the robustify client-side script caused problems with the replay of web-archived pages that included it.**
 
+Details: For instance, [this page included the robustify script when it was on the live-web](https://arquivo.pt/wayback/20180628131252/http://visibilidade.net/tutorial/index.html). The navigation among links to content that is no longer online works fine. However, if the links references a version of a resource that is still online, the status_code.php returns 200 and the robustify script prevents Pywb from rewriting the URL to be redirected to the web archive. Observe this behavior by clicking on link [A escrita para a web obedece a regras diferentes:](https://arquivo.pt/wayback/20180628131252/http://visibilidadenet.wordpress.com/2012/12/28/a-escrita-para-a-web-obedece-a-regras-diferentes/), if the site http://visibilidadenet.wordpress.com is still online.
+
 Robustify.arquivo.pt is a mechanism that automatically fixes broken links in web pages. 
 
 When a broken link is detected, it provides users the option to access a previous version of the linked web page that was preserved by a web archive. Webmasters just need to add one single line of code to benefit from this feature on their sites and stop worrying about fixing the numerous broken links that rise across their old pages.
